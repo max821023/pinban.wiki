@@ -9,7 +9,7 @@ Pinban, a Trello clone, is a pinboard/kanban application that allows users to pu
   + Users can use a demo login to try the site
 
 ### 3. Boards
-  + Users can create, edit, and boards
+  + Users can create and edit boards
   + Users can see their boards from the dashboard
   + Users can see their recently viewed boards
   + Users can mark their boards as important
