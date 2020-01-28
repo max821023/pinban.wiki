@@ -16,3 +16,12 @@ The following routes, defined in `App`, will render components after `NavBar`
 + `/boards`
   + `BoardsIndex`
     + `BoardIndexItem`
+  + `BoardForm`
++ `/boards/:boardId`
+  + `ListIndex`
+    + `ListItem`
+      + `CardItem`
+        + `CardShow`
+          + `CommentForm`
+      + `CardForm`
+    + `ListForm`
