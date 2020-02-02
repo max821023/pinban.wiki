@@ -76,14 +76,12 @@
     users: {
       10: {
         id: 10,
-        email: "user1@example.com",
         username: "user1",
         board_ids: [1],
         comment_ids: [1],
       },
       20: {
         id: 20,
-        email: "user2@example.com",
         username: "user2",
         board_ids: [1],
         comment_ids: [2],
