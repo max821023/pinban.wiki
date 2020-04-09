@@ -20,6 +20,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
+| `board_background`   | string    | optional                       |
 | `description`        | text      | optional                       |
 | `archived`           | boolean   | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
